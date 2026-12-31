@@ -4,7 +4,7 @@ This application contains example of code for the Orders SDK usable to add order
 
 ## Requirements
 
-Node 18 or higher.
+Node 22.15 or higher within the 22.x release line, Node 24.x, or Node 26 or higher.
 
 ## Installation
 

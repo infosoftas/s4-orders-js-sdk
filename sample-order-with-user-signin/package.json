@@ -36,7 +36,7 @@
         "babel-loader": "^10.0.0",
         "copy-webpack-plugin": "^14.0.0",
         "css-loader": "^7.1.2",
-        "rimraf": "^6.1.4",
+        "rimraf": "^6.1.7",
         "dotenv-webpack": "^8.1.0",
         "eslint": "^8.2.0",
         "eslint-config-airbnb": "^19.0.4",
@@ -62,5 +62,8 @@
     },
     "publishConfig": {
         "access": "restricted"
+    },
+    "engines": {
+        "node": "^22.15.0 || ^24.0.0 || >=26.0.0"
     }
 }
